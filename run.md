@@ -1,4 +1,3 @@
-# Vishrutha Gopa: Portfolio
 
 My personal website, built with React
 
