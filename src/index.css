@@ -299,3 +299,13 @@ h1,
 h2 {
   font-family: "Poppins", sans-serif;
 }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn svg {
+  position: relative;
+}
