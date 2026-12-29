@@ -7,7 +7,6 @@ export default function Hero() {
       <h1>Vishrutha Gopa</h1>
       <p className="lead">
         Computer Science student at Carleton University, specializing in Machine Learning and AI.
-        Currently an AI Software Developer at Ciena.
       </p>
       <div className="buttons">
         <a className="btn solid" href="https://linkedin.com/in/vishrutha-gopa" target="_blank" rel="noopener">
