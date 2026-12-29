@@ -1,3 +1,5 @@
+import ThemeToggle from "./ThemeToggle.jsx";
+
 const links = ["Home", "About", "Skills", "Education", "Experience", "Projects", "Resume"];
 
 export default function Navbar() {
@@ -10,6 +12,9 @@ export default function Navbar() {
             <a href={`#${link.toLowerCase()}`}>{link}</a>
           </li>
         ))}
+        <li>
+          <ThemeToggle />
+        </li>
       </ul>
     </nav>
   );

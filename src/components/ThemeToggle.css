@@ -1,0 +1,47 @@
+/* the theme switch: same look in both themes */
+nav ul {
+    align-items: center;
+}
+
+.theme-toggle {
+    display: block;
+    width: 56px;
+    height: 30px;
+    padding: 2px;
+    margin-left: 8px;
+    cursor: pointer;
+    border: 2px solid #2a2344;
+    border-radius: 30px;
+    background: #c4e4ff;
+    transition: background .25s;
+}
+
+.theme-toggle .knob {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffe27a;
+    font-size: 13px;
+    line-height: 1;
+    transition: transform .25s;
+}
+
+.theme-toggle.dark {
+    background: #2d2f63;
+    border-color: #a78bfa;
+}
+
+.theme-toggle.dark .knob {
+    transform: translateX(26px);
+    background: #eef3ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .theme-toggle,
+    .theme-toggle .knob {
+        transition: none;
+    }
+}
